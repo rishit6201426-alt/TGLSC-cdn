@@ -1,0 +1,2 @@
+# TGLSC-cdn
+free tglsc
